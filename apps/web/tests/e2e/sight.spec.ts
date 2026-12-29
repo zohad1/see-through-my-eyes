@@ -120,11 +120,11 @@ test('the blurred spot follows the pointer, and hides only what is there', async
 
 test('your own picture goes through the exact filter and can be saved', async ({
   page,
-  baseURL = '',
+  baseURL,
 }) => {
   const calls: string[] = [];
   page.on('request', (request) => {
-    if (!/^(blob|data):/.test(request.url()) && !request.url().startsWith(baseURL))
+    if (!/^(blob|data):/.test(request.url()) && !request.url().startsWith(`${baseURL}/`))
       calls.push(request.url());
   });
   await page.goto('/#own');
