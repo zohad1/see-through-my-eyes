@@ -50,8 +50,9 @@ export default function Start() {
         <strong>A filter for two minutes is not a life.</strong> People who live with this have
         years of practice that you do not have. In{' '}
         <a href="https://doi.org/10.1037/rep0000127">a study from 2017</a>, playing at being
-        disabled made people feel more pity, and no more willing to work together. So do not look at
-        the person here. Look at the page, because that is the part that you can repair.
+        disabled made people feel helpless, and did not improve how they think about being with
+        disabled people. So do not look at the person here. Look at the page, because that is the
+        part that you can repair.
       </p>
     </main>
   );

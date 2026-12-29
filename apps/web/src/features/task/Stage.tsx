@@ -60,10 +60,11 @@ export default function Stage({ page, view, at = '', zoom = 1, frame, onReady }:
         <svg width="0" height="0" aria-hidden="true">
           <filter
             id="sight"
-            x="-20%"
-            y="-20%"
-            width="140%"
-            height="140%"
+            // Room for the widest blur, or the edges turn grey.
+            x="-25%"
+            y="-60%"
+            width="150%"
+            height="220%"
             colorInterpolationFilters={filter.space}
             // Only numbers from our own functions.
             dangerouslySetInnerHTML={{ __html: filter.html }}
