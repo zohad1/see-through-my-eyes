@@ -1,0 +1,13 @@
+{
+  "name": "@see-through/sight",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./chart": "./src/chart.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}

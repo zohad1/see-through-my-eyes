@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Harbour Clinic: hours, directions and appointments</title>
+    <link rel="stylesheet" href="repaired.css" />
+    <script type="module" src="clinic.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="#top" class="logo"><img src="logo.svg" alt="Harbour Clinic" /></a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#hours">Hours</a></li>
+          <li><a href="#way">Finding us</a></li>
+          <li><a href="#blood">Blood tests</a></li>
+        </ul>
+      </nav>
+      <button type="button" data-task="book">Book an appointment</button>
+    </header>
+
+    <main id="top">
+      <div class="hero">
+        <h1>Health,<br />with a view.</h1>
+        <p>Seven doctors, one harbour, and time for you.</p>
+      </div>
+
+      <p class="notice" role="status"><strong>Laboratory closed today.</strong> Blood tests are in room 12.</p>
+
+      <div class="two">
+        <section id="hours">
+          <h2>Opening hours</h2>
+          <table>
+            <tr><th scope="row">Monday to Thursday</th><td>8:00 to 18:00</td></tr>
+            <tr><th scope="row">Friday</th><td>8:00 to 14:00</td></tr>
+            <tr><th scope="row">Saturday</th><td>9:00 to 12:00</td></tr>
+          </table>
+          <p>At night, call <a href="tel:05550199">0555 0199</a>.</p>
+        </section>
+
+        <section id="way">
+          <h2>Finding us</h2>
+          <h3>By bus</h3>
+          <p><strong>Bus 26</strong> stops at the door.</p>
+          <p>Bus 14 stops at the harbour, 5 minutes away.</p>
+          <h3>The door</h3>
+          <p>Blue door in Mill Lane. Take the lift to <strong>floor 2</strong>.</p>
+        </section>
+      </div>
+
+      <section id="blood">
+        <h2>Before your blood test</h2>
+        <ul data-read>
+          <li>Do not eat for <strong>12 hours</strong>.</li>
+          <li>Drink only <strong>water</strong>.</li>
+          <li>Take your medicine as always.</li>
+        </ul>
+      </section>
+
+      <section id="form">
+        <h2>Write to us</h2>
+        <form novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" autocomplete="name" value="A. Rahman" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" autocomplete="email" value="a.rahman@example.com" />
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" type="tel" autocomplete="tel" value="0555 0134" />
+          </div>
+          <div class="field bad">
+            <label for="date">Date</label>
+            <input id="date" value="14 March" aria-invalid="true" aria-describedby="why" />
+            <p id="why">This day has passed. Choose a later one.</p>
+          </div>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer><p>Harbour Clinic, 1 Harbour Street, 0555 0100</p></footer>
+  </body>
+</html>
