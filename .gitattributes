@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.webp binary
+*.png binary
+apps/web/public/hello.git/** binary linguist-generated
+packages/git/src/hello.json linguist-generated
