@@ -113,6 +113,8 @@ test('the blurred spot follows the pointer, and hides only what is there', async
     return sum;
   };
   await page.mouse.move(bar.x + 700, bar.y + 300);
+  // The headline takes a moment to be drawn.
+  await expect.poll(detail).toBeGreaterThan(1000);
   const far = await detail();
   await page.mouse.move(bar.x + 85, bar.y + 155);
   await expect.poll(detail).toBeLessThan(far / 3);
