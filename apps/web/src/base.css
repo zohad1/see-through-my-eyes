@@ -1,0 +1,123 @@
+@import "@fontsource-variable/atkinson-hyperlegible-next/wght.css";
+@import "@fontsource/atkinson-hyperlegible-mono/400.css";
+
+/* A pavement at night: dark ground, and a yellow path that you can feel with your feet. */
+:root {
+  --ground: #26282b;
+  --slab: #313438;
+  --joint: #1b1d1f;
+  --yellow: #ffc629;
+  --ink: #17181a;
+  --sheet: #f6f4ef;
+  --soft: #c9ccd0;
+  --code: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+  color-scheme: dark;
+  font:
+    18px / 1.5 "Atkinson Hyperlegible Next Variable",
+    "Segoe UI",
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #fff;
+  background: var(--ground);
+}
+
+h1,
+h2,
+h3,
+p,
+dl,
+dd,
+pre,
+figure {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+code,
+pre {
+  font-family: var(--code);
+}
+
+:focus-visible {
+  outline: 4px solid #fff;
+  outline-offset: 3px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 8px 26px;
+  font-weight: 750;
+  color: var(--ink);
+  text-decoration: none;
+  background: var(--yellow);
+  border: 3px solid var(--yellow);
+  border-radius: 6px;
+}
+
+.button:hover {
+  background: #ffd965;
+}
+
+.button[data-plain] {
+  color: #fff;
+  background: transparent;
+  border-color: #8b9097;
+}
+
+.button[data-plain]:hover {
+  border-color: #fff;
+}
+
+.button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+.quiet {
+  min-height: 44px;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  background: none;
+  border: 0;
+}
+
+@media (max-width: 560px) {
+  :root {
+    font-size: 17px;
+  }
+}

@@ -1,5 +1,5 @@
 export { COLOURS, coloursLive, coloursPicture, type Kind, seeColour } from './colour.ts';
-export { fromLight, toLight } from './light.ts';
+export { BRIGHTNESS, fromLight, toLight } from './light.ts';
 export { seeLive } from './live.ts';
 export { type Picture, seePicture } from './picture.ts';
 export {
