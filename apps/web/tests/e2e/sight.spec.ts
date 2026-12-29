@@ -65,6 +65,10 @@ test('the filter changes with the sliders, and the page with its size', async ({
 
 test('red and green become alike only through the filter', async ({ page }) => {
   await start(page, 'colour');
+  // The clinic scrolls to its form when it has loaded.
+  await expect(
+    page.locator('iframe').contentFrame().locator('.field input').nth(2),
+  ).toBeInViewport();
   const colours = async () => {
     const pixels: number[][] = [];
     const fields = page.locator('iframe').contentFrame().locator('.field input');
@@ -114,10 +118,14 @@ test('the blurred spot follows the pointer, and hides only what is there', async
   await expect.poll(detail).toBeLessThan(far / 3);
 });
 
-test('your own picture goes through the exact filter and can be saved', async ({ page }) => {
+test('your own picture goes through the exact filter and can be saved', async ({
+  page,
+  baseURL,
+}) => {
   const calls: string[] = [];
   page.on('request', (request) => {
-    if (!/^(blob|data):|localhost/.test(request.url())) calls.push(request.url());
+    if (!/^(blob|data):/.test(request.url()) && !request.url().startsWith(`${baseURL}/`))
+      calls.push(request.url());
   });
   await page.goto('/#own');
   await page.getByRole('button', { name: 'an eye chart' }).click();
