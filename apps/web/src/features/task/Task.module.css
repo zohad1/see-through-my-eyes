@@ -1,0 +1,171 @@
+.page {
+  display: grid;
+  gap: 16px;
+  width: 100%;
+  max-width: 1320px;
+  padding: 10px clamp(16px, 4vw, 64px) 40px;
+  margin: 0 auto;
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  align-items: center;
+}
+
+.top > a {
+  padding: 8px 0;
+}
+
+.top ol {
+  display: flex;
+  gap: 4px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.top li a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  font-weight: 750;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.top li a:hover {
+  background: #3b3f44;
+}
+
+.top li a[aria-current] {
+  color: var(--ink);
+  background: var(--yellow);
+}
+
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  align-items: baseline;
+}
+
+.head h1 {
+  font-size: clamp(38px, 4.6vw, 68px);
+}
+
+.head p {
+  color: var(--soft);
+}
+
+/* The question stands on the path. */
+.task {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 30px;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 84px;
+  padding: 14px 24px 14px 108px;
+  color: var(--ink);
+  background: url("/stop.svg") 0 0 / 84px 84px no-repeat var(--yellow);
+  border-radius: 4px;
+}
+
+.task h2 {
+  flex: 1;
+  min-width: min(100%, 260px);
+  font-size: clamp(24px, 2.3vw, 34px);
+}
+
+.task h2:focus {
+  outline: none;
+}
+
+.task :global(.button) {
+  color: #fff;
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.clock {
+  min-width: 3.2em;
+  font-size: 30px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  text-align: right;
+}
+
+.before {
+  display: grid;
+  gap: 14px;
+  max-width: 40em;
+  padding: 14px 0;
+  font-size: 1.2em;
+}
+
+.stage {
+  position: relative;
+}
+
+.under {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 36px;
+  align-items: end;
+}
+
+.under > p {
+  flex: 1;
+  min-width: 12em;
+  align-self: center;
+  font-weight: 700;
+}
+
+.answers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+.answers legend {
+  padding: 0 0 6px;
+  color: var(--soft);
+}
+
+.answers button {
+  min-width: 74px;
+  min-height: 50px;
+  padding: 6px 18px;
+  font-weight: 700;
+  background: var(--slab);
+  border: 2px solid #8b9097;
+  border-radius: 6px;
+}
+
+.answers button:hover:enabled {
+  border-color: #fff;
+}
+
+.answers button[aria-pressed="true"] {
+  color: var(--ink);
+  background: #fff;
+  border-color: #fff;
+}
+
+.answers button:disabled {
+  text-decoration: line-through;
+  cursor: default;
+}
+
+@media (max-width: 560px) {
+  .task {
+    padding: 14px 16px 14px 76px;
+    background-size: 58px 58px;
+  }
+}
