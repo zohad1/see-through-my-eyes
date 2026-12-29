@@ -1,0 +1,223 @@
+/* A page as many are made. Nothing here is a trick: every barrier is a common one. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font:
+    300 14px / 1.5 "Segoe UI",
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  color: #7d8b91;
+  background: #fff;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  padding: 0 28px;
+  background: #fff;
+  border-bottom: 1px solid #eef2f3;
+}
+
+.logo {
+  height: 30px;
+}
+
+.icons {
+  display: flex;
+  gap: 18px;
+}
+
+.icons button,
+.icon {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  outline: none;
+}
+
+svg {
+  width: 22px;
+  fill: none;
+  stroke: #9fb0b5;
+  stroke-width: 1.4;
+}
+
+.toast {
+  position: fixed;
+  top: 78px;
+  right: 18px;
+  z-index: 1;
+  max-width: 210px;
+  padding: 10px 14px;
+  font-size: 12px;
+  color: #8d9aa0;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 2px 14px #1e556026;
+  transition: opacity 0.6s;
+}
+
+.toast.gone {
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    opacity 0.6s,
+    visibility 0s 0.6s;
+}
+
+.hero {
+  position: relative;
+  height: 330px;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.title,
+.lead {
+  position: absolute;
+  left: 28px;
+  color: #fff;
+}
+
+.title {
+  top: 64px;
+  font-size: 50px;
+  font-weight: 200;
+  line-height: 1.05;
+}
+
+.lead {
+  top: 184px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 28px;
+}
+
+.cards a {
+  color: #9aa7ad;
+  text-decoration: none;
+}
+
+.card {
+  padding: 18px;
+  text-align: center;
+  border: 1px solid #eef2f3;
+  border-radius: 8px;
+}
+
+.card img {
+  height: 34px;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 28px;
+  padding: 0 28px 28px;
+}
+
+.subtitle {
+  margin-bottom: 8px;
+  font-size: 20px;
+  font-weight: 200;
+  color: #5f7a81;
+}
+
+.dense {
+  font-size: 12px;
+  line-height: 1.35;
+  text-align: justify;
+}
+
+.form {
+  padding: 28px;
+  background: #f7fafa;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+input {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  font: inherit;
+  color: #5d6b70;
+  background: #fff;
+  border: 1.5px solid;
+  border-radius: 5px;
+  outline: none;
+}
+
+.good input {
+  border-color: #8f9f3d;
+}
+
+.bad input {
+  border-color: #dc7b52;
+}
+
+.submit {
+  padding: 9px;
+  color: #fff;
+  text-align: center;
+  cursor: pointer;
+  background: #8fc1c8;
+  border-radius: 5px;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 60px;
+  padding: 28px 28px 90px;
+  font-size: 12px;
+  color: #a9b4b8;
+}
+
+.bar {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 16px 28px;
+  color: #8d9aa0;
+  background: #fff;
+  border-top: 1px solid #eef2f3;
+}
+
+.bar a {
+  color: inherit;
+}
+
+.bar button {
+  padding: 3px 14px;
+  margin-left: 12px;
+  color: #fff;
+  background: #8fc1c8;
+  border: 0;
+  border-radius: 4px;
+}
