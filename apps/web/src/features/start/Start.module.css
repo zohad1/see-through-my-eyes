@@ -1,0 +1,99 @@
+.start {
+  --tile: clamp(58px, 5.4vw, 82px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  grid-template-rows: auto 1fr;
+  gap: 0 clamp(30px, 5vw, 90px);
+  width: 100%;
+  max-width: 1500px;
+  padding: 0 clamp(16px, 4vw, 64px);
+  margin: 0 auto;
+}
+
+.intro {
+  padding-top: clamp(30px, 9vh, 100px);
+}
+
+.intro h1 {
+  font-size: clamp(58px, 7.6vw, 124px);
+  line-height: 0.92;
+  letter-spacing: -0.035em;
+}
+
+.intro p {
+  max-width: 27em;
+  margin: 28px 0;
+  font-size: 1.24em;
+}
+
+/* The path runs down the page. Bars mean "go on", and dots mean "stop here". */
+.path {
+  grid-row: 1 / 3;
+  grid-column: 2;
+}
+
+.path ol {
+  height: 100%;
+  padding: calc(var(--tile) * 0.75) 0 0;
+  margin: 0;
+  list-style: none;
+  background: url("/go.svg") 0 0 / var(--tile) var(--tile) repeat-y;
+}
+
+.path li {
+  height: calc(var(--tile) * 1.25);
+}
+
+.path a {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: var(--tile);
+  padding-left: calc(var(--tile) * 2 + 22px);
+  line-height: 1.2;
+  text-decoration: none;
+  background:
+    url("/stop.svg") 0 0 / var(--tile) var(--tile) no-repeat,
+    url("/go-across.svg") var(--tile) 0 / var(--tile) var(--tile) no-repeat;
+  border-radius: 2px;
+}
+
+.path strong {
+  font-size: clamp(23px, 2.1vw, 34px);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.path a:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 4px;
+  text-underline-offset: 6px;
+}
+
+.path span {
+  color: var(--soft);
+}
+
+.honest {
+  max-width: 34em;
+  padding: 40px 0 30px;
+}
+
+@media (max-width: 900px) {
+  .start {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+
+  .path {
+    grid-row: auto;
+    grid-column: 1;
+    margin-top: 40px;
+  }
+
+  .path a {
+    padding-left: calc(var(--tile) + 18px);
+    background: url("/stop.svg") 0 0 / var(--tile) var(--tile) no-repeat;
+  }
+}

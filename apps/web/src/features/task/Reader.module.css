@@ -1,0 +1,80 @@
+.reader {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+  background: #000;
+  border: 2px solid #4b4f55;
+  border-radius: 6px;
+}
+
+.voice {
+  width: 130px;
+  fill: var(--yellow);
+}
+
+.voice rect {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes voice {
+  from {
+    transform: scaleY(0.25);
+  }
+}
+
+.said {
+  display: grid;
+  align-content: center;
+  max-width: 26em;
+  min-height: 3em;
+  font-size: 1.35em;
+  line-height: 1.3;
+}
+
+.keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.keys button {
+  min-height: 50px;
+  padding: 6px 16px;
+  background: #1c1e20;
+  border: 2px solid #8b9097;
+  border-radius: 6px;
+}
+
+.keys button:hover {
+  border-color: #fff;
+}
+
+.keys kbd {
+  margin-left: 8px;
+  font: inherit;
+  color: var(--yellow);
+}
+
+@media (pointer: coarse) {
+  .keys kbd {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .voice rect {
+    animation: voice 0.5s ease-in-out 3 alternate;
+  }
+
+  .voice rect:nth-child(even) {
+    animation-direction: alternate-reverse;
+  }
+}

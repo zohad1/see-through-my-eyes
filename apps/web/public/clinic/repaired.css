@@ -1,0 +1,196 @@
+/* The same clinic and the same colours, with the barriers taken away. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font:
+    18px / 1.55 "Segoe UI",
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  color: #17353c;
+  background: #fff;
+}
+
+a {
+  color: #14505c;
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid #14505c;
+  outline-offset: 3px;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  align-items: center;
+  padding: 14px 28px;
+}
+
+.logo img {
+  display: block;
+  height: 40px;
+}
+
+nav {
+  margin-left: auto;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 8px 0;
+}
+
+button {
+  min-height: 48px;
+  padding: 8px 22px;
+  font: inherit;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  background: #14505c;
+  border: 0;
+  border-radius: 8px;
+}
+
+.hero {
+  padding: 40px 28px 190px;
+  background: #cfe3e6 url("harbour.svg") center bottom / cover;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: 56px;
+}
+
+.hero p {
+  max-width: 17em;
+  margin: 14px 0 0;
+  font-size: 22px;
+}
+
+.notice {
+  padding: 18px 28px;
+  margin: 0;
+  font-size: 22px;
+  color: #17353c;
+  background: #ffe08a;
+}
+
+section {
+  padding: 28px;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+}
+
+h2 {
+  margin-bottom: 14px;
+  font-size: 32px;
+}
+
+h3 {
+  margin: 18px 0 4px;
+  font-size: 22px;
+}
+
+p {
+  margin: 0 0 10px;
+}
+
+table {
+  margin-bottom: 14px;
+  font-size: 22px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 6px 24px 6px 0;
+  text-align: left;
+}
+
+#blood ul {
+  padding-left: 1.1em;
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.8;
+}
+
+#form {
+  background: #eef5f6;
+}
+
+form {
+  display: grid;
+  gap: 18px;
+  max-width: 440px;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  border: 2px solid #52747b;
+  border-radius: 8px;
+}
+
+.bad input {
+  border: 4px solid #a3260f;
+}
+
+.bad p {
+  margin: 6px 0 0;
+  font-weight: 700;
+  color: #a3260f;
+}
+
+.bad p::before {
+  display: inline-grid;
+  place-items: center;
+  width: 1.4em;
+  margin-right: 8px;
+  color: #fff;
+  content: "!" / "";
+  background: #a3260f;
+  border-radius: 50%;
+}
+
+form button {
+  justify-self: start;
+}
+
+footer {
+  padding: 10px 28px 20px;
+}

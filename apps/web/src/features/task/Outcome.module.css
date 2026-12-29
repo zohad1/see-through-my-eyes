@@ -1,0 +1,150 @@
+.outcome {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 44px clamp(30px, 5vw, 80px);
+  padding-top: 10px;
+}
+
+.outcome h2 {
+  margin-bottom: 18px;
+  font-size: clamp(28px, 2.8vw, 40px);
+}
+
+.ways,
+.look,
+.next {
+  grid-column: 1 / -1;
+}
+
+.way {
+  margin-bottom: 20px;
+}
+
+.way h2 {
+  margin-bottom: 6px;
+  font-size: 1em;
+  font-weight: 500;
+}
+
+.path {
+  min-width: 14px;
+  height: 58px;
+  background: url("/go-across.svg") 0 0 / 58px 58px;
+}
+
+@keyframes walk {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+
+  to {
+    clip-path: inset(0);
+  }
+}
+
+.way p {
+  margin-top: 6px;
+}
+
+.way strong {
+  font-size: 1.7em;
+}
+
+.fine {
+  color: var(--soft);
+}
+
+.repairs {
+  display: grid;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.repairs p {
+  max-width: 38em;
+  font-size: 1.12em;
+}
+
+.code {
+  display: grid;
+  gap: 4px;
+  margin: 10px 0 6px;
+}
+
+.code pre {
+  padding: 8px 12px;
+  overflow-wrap: anywhere;
+  font-size: 0.88em;
+  white-space: pre-wrap;
+  background: var(--joint);
+  border-radius: 4px;
+}
+
+.code del {
+  color: #ffb29b;
+  text-decoration-color: #ff8a65;
+}
+
+.code ins {
+  color: #b8e6a3;
+  text-decoration: none;
+}
+
+.people p {
+  margin-bottom: 14px;
+  font-size: 1.12em;
+}
+
+.next,
+.switches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.switches {
+  gap: 10px 22px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.switches button {
+  min-height: 46px;
+  padding: 6px 18px;
+  background: var(--slab);
+  border: 2px solid #8b9097;
+  border-radius: 6px;
+}
+
+.switches button[aria-pressed="true"] {
+  color: var(--ink);
+  background: #fff;
+  border-color: #fff;
+}
+
+.switches label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 46px;
+}
+
+.switches input {
+  width: 24px;
+  height: 24px;
+  accent-color: var(--yellow);
+}
+
+@media (max-width: 900px) {
+  .outcome {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .path {
+    animation: walk 0.9s ease-out;
+  }
+}

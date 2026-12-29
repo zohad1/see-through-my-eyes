@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home</title>
+    <link rel="stylesheet" href="usual.css" />
+    <script type="module" src="clinic.js"></script>
+  </head>
+  <body>
+    <div class="header">
+      <a href="#"><img src="harbour-clinic-logo_v2.svg" class="logo" /></a>
+      <div class="icons">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" /></svg></div>
+        <button><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6" /><path d="m15 15 6 6" /></svg></button>
+        <button data-task="book"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5M9 15h6" /></svg></button>
+        <button><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" /><path d="M4 21q0-8 8-8t8 8" /></svg></button>
+      </div>
+    </div>
+
+    <div class="toast">Laboratory closed today. Blood tests are in room 12.</div>
+
+    <div class="hero">
+      <img src="harbour.svg" />
+      <div class="title">Health,<br />with a view.</div>
+      <div class="lead">Seven doctors, one harbour, and time for you.</div>
+    </div>
+
+    <div class="cards">
+      <a href="#"><div class="card"><img src="img_0041.svg" /><div>Family</div></div></a>
+      <a href="#"><div class="card"><img src="img_0042.svg" /><div>Heart</div></div></a>
+      <a href="#"><div class="card"><img src="img_0043.svg" /><div>Travel</div></div></a>
+    </div>
+
+    <div class="two">
+      <div>
+        <div class="subtitle">Finding us</div>
+        <div class="dense">
+          Our practice is situated in the former customs house on the corner of Harbour Street and
+          Mill Lane, which can be reached conveniently by public transport from all parts of the
+          city, as bus 14 calls at the harbour, from where it is a pleasant walk of some five
+          minutes, whereas bus 26 stops directly at the door, and for visitors arriving by car a
+          limited number of spaces is available in the courtyard, the entrance to the practice
+          itself being the blue door in Mill Lane, from which a lift takes you to the second floor,
+          where the reception will be happy to assist you.
+        </div>
+      </div>
+      <div>
+        <div class="subtitle">Before your blood test</div>
+        <div class="dense">
+          <span data-read>In order to ensure the reliability of the results obtained, patients are kindly requested to refrain from the consumption of food for a period of no less than twelve hours prior to the scheduled collection of the sample, with the exception of water, which may be consumed in customary quantities, whereas beverages such as coffee, juice or milk are to be avoided. Prescribed medication should be continued unless instructions to the contrary have been issued by the attending physician.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="form" id="form">
+      <div class="subtitle">Write to us</div>
+      <form novalidate>
+        <div class="field good"><input value="A. Rahman" placeholder="Name" /></div>
+        <div class="field good"><input value="a.rahman@example.com" placeholder="Email" /></div>
+        <div class="field bad"><input value="0555 01" placeholder="Phone" /></div>
+        <div class="field good"><input value="14 March" placeholder="Date" /></div>
+        <div class="submit">Send</div>
+      </form>
+    </div>
+
+    <div class="footer">
+      <div>Harbour Clinic<br />1 Harbour Street</div>
+      <div>Mon-Thu 08:00-18:00<br />Fri 08:00-14:00<br />Sat 09:00-12:00</div>
+      <div>0555 0100<br />Night line 0555 0199</div>
+    </div>
+
+    <div class="bar">We use cookies to make your visit nicer. <a href="#">More</a> <button>OK</button></div>
+  </body>
+</html>
