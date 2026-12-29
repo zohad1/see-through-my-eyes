@@ -1,0 +1,57 @@
+.screen {
+  --x: 50%;
+  --y: 45%;
+  position: relative;
+  height: clamp(380px, 100dvh - 400px, 700px);
+  overflow: hidden;
+  /* Also keeps what is around the screen out of the blur. */
+  clip-path: inset(0 round 6px);
+  background: #fff;
+  border-radius: 6px;
+}
+
+.light {
+  position: absolute;
+  inset: 0;
+}
+
+/* Larger, as with Ctrl and +. The page gets fewer pixels, and each of them is larger. */
+.screen iframe {
+  width: calc(100% / var(--zoom));
+  height: calc(100% / var(--zoom));
+  color-scheme: light;
+  border: 0;
+  transform: scale(var(--zoom));
+  transform-origin: 0 0;
+}
+
+.middle,
+.patches {
+  position: absolute;
+  top: var(--y);
+  left: var(--x);
+  pointer-events: none;
+  translate: -50% -50%;
+}
+
+/* Six degrees wide. */
+.middle {
+  width: calc(var(--degree) * 7);
+  aspect-ratio: 1;
+  backdrop-filter: blur(15px);
+  mask-image: radial-gradient(closest-side, #000 72%, transparent);
+}
+
+/* Patches begin a few degrees from the centre, more of them above. */
+.patches {
+  width: calc(var(--degree) * 60);
+  aspect-ratio: 1.3;
+  backdrop-filter: blur(17px);
+  mask-image:
+    radial-gradient(18% 13% at 37% 40%, #000 60%, transparent),
+    radial-gradient(20% 12% at 59% 38%, #000 60%, transparent),
+    radial-gradient(14% 22% at 74% 45%, #000 60%, transparent),
+    radial-gradient(16% 26% at 24% 52%, #000 60%, transparent),
+    radial-gradient(16% 11% at 63% 63%, #000 60%, transparent),
+    radial-gradient(60% 22% at 50% 12%, #000 70%, transparent);
+}
