@@ -2,6 +2,8 @@
 
 **One clinic website, and six people who cannot use it.** Do a small task the way they have to. Then do it again, after the page was repaired.
 
+**[Open see-through-my-eyes.vercel.app](https://see-through-my-eyes.vercel.app)**
+
 [![CI](https://github.com/zohad1/see-through-my-eyes/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/zohad1/see-through-my-eyes/actions/workflows/ci.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-ffc629)](LICENSE)
 
